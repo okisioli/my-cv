@@ -9,10 +9,11 @@
 #let cv-theme(body) = [
   #set page(
     paper: theme.page-paper,
-    margin: (top: theme.page-top-padding, bottom: 0pt, x: 0pt),
+    // Match the top margin at the bottom of printed sheets.
+    margin: (top: theme.page-top-padding, bottom: if theme.print-mode { theme.page-top-padding } else { 0pt }, x: 0pt),
     // The Introduction heading and the space below the header sit outside section blocks.
     fill: if theme.dark-mode { theme.section-color } else { none },
-    background: section-page-background(),
+    background: if theme.print-mode { none } else { section-page-background() },
     foreground: section-page-borders(),
   )
   #set text(size: 9.7pt, ..theme.cv-text)

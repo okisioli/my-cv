@@ -5,7 +5,7 @@ and supplied by Actions; GITHUB_REPOSITORY supplies the Markdown link context.
 README.md and PROJECTS.md supply /cv/ and /projects/. The welcome page is HTML.
 Edit index.html for the welcome HTML, page.html for the shared page wrapper,
 and style.css for presentation. No Markdown content is duplicated in HTML.
-The publish workflow combines this output with both Windows-built PDFs.
+The publish workflow combines this output with the Windows-built PDFs.
 """
 
 import json
@@ -76,7 +76,7 @@ def main():
         markdown = (root / filename).read_text(encoding="utf-8")
         # The README uses absolute links so its downloads also work on GitHub.
         if filename == "README.md":
-            for pdf in ("cv-light.pdf", "cv-dark.pdf"):
+            for pdf in ("cv-light.pdf", "cv-dark.pdf", "cv-print.pdf"):
                 markdown = markdown.replace(f"https://okisioli.github.io/my-cv/{pdf}", f"../{pdf}")
         page = render_page(template, slug, title, description, render_markdown(markdown))
         destination = output / slug / "index.html"

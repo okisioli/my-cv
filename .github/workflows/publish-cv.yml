@@ -53,11 +53,23 @@ jobs:
   build-dark:
     uses: ./.github/workflows/build-cv-dark.yml
 
+  build-print:
+    runs-on: windows-2025
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v7
+
+      - name: Build print PDF
+        uses: ./.github/actions/build-cv
+        with:
+          mode: print
+
   # Publish on Ubuntu, which supports the Pages deployment actions.
-  # Both PDFs are packaged with the same site deployment.
+  # The PDFs are packaged with the same site deployment.
   deploy:
     if: github.ref == 'refs/heads/main'
-    needs: [build-light, build-dark, build-site]
+    needs: [build-light, build-dark, build-print, build-site]
     runs-on: ubuntu-24.04
 
     permissions:
@@ -79,7 +91,7 @@ jobs:
       - name: Download PDFs
         uses: actions/download-artifact@v8
         with:
-          pattern: cv-@(light|dark)
+          pattern: cv-@(light|dark|print)
           merge-multiple: true
           path: build/public
 
