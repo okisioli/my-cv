@@ -36,6 +36,7 @@
         ]).join(linebreak())
       ]
     ],
-    profile-photo("/" + profile.photo),
+    // Keep the header grid and omit the photo from the print edition.
+    if theme.print-mode { [] } else { profile-photo("/" + profile.photo) },
   ),
 )

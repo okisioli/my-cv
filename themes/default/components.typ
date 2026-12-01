@@ -87,9 +87,12 @@
       boundary-y > theme.page-top-padding + 0.01pt
     ) {
       let previous = sections.at(index - 1)
-      if previous.value != section.value {
-        place(top + left, dy: boundary-y, line(
-          length: 100%,
+      if theme.print-mode or previous.value != section.value {
+        // Keep print rules within the same horizontal insets as the text.
+        let left-inset = if theme.print-mode { theme.section-padding.left } else { 0pt }
+        let right-inset = if theme.print-mode { theme.section-padding.right } else { 0pt }
+        place(top + left, dx: left-inset, dy: boundary-y, line(
+          length: 100% - left-inset - right-inset,
           stroke: theme.section-border,
         ))
       }

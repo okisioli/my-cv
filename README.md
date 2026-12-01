@@ -35,9 +35,16 @@ If the default CV is too bright, you can compile it with the lights off.
 typst compile --input mode=dark cv.typ cv-dark.pdf
 ```
 
+For printing on A4, use the monochrome edition with horizontal dividers and no photo.
+
+```bash
+typst compile --input mode=print cv.typ cv-print.pdf
+```
+
 ## 📦 Download the PDF
 
 For your convenience (and HR), an up-to-date version can be downloaded below:
 
 - [Light Mode](https://okisioli.github.io/my-cv/cv-light.pdf)
 - [Dark Mode](https://okisioli.github.io/my-cv/cv-dark.pdf)
+- [Print Edition](https://okisioli.github.io/my-cv/cv-print.pdf)

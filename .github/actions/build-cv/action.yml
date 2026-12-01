@@ -1,9 +1,9 @@
 name: Build CV PDF
-description: Compile and upload one CV palette on Windows
+description: Compile and upload one CV theme on Windows
 
 inputs:
   mode:
-    description: CV palette (light or dark)
+    description: CV mode passed to Typst
     required: true
 
 runs:
