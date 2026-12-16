@@ -110,7 +110,7 @@
         "projects": [
           {
             "title": "PRIME",
-            "summary": "Worked on the company's **flagship broadcast graphics platform** with a real-time playout system where **reliability and responsiveness** were **_critical_**.",
+            "summary": "Worked on the company's **flagship broadcast graphics platform** with an **advanced 3D scene designer** and a **real-time playout system** where **reliability and responsiveness** were **_critical_**.",
             "details": {
               "role": ".NET Developer",
               "dates": "Sep 2022 – Oct 2025",
@@ -155,7 +155,7 @@
               ]
             },
             "items": [
-              "Had a voice in shaping a brand-new product on top of an established",
+              "Had a voice in shaping a brand-new product on top of the complany's long-term flagship product.",
               "**Was responsible for** major parts of the **new UI and features**.",
               "Contributed to **engine-level features** and business logic."
             ]
@@ -306,9 +306,9 @@
             ]
           },
           "A visual .NET **UI debug tool** for **hybrid WPF and WinForms** applications",
-          "A personal **spending tracking app with an LLM twist**. Cross-platform, made in .NET using **Avalonia**, with **backend-as-a-service** through **Supabase**.",
+          "A personal **spending tracking app with an LLM twist**: cross-platform, made in .NET using **Avalonia**, with **backend-as-a-service** through **Supabase**.",
           "**Android app turning** user's favorite **camera roll footage into live wallpapers**, chosen on random on every screen unlock",
-          "Early-stage **restaurant rating** application with an unique take on the discovery experience, build on the **Java** stack with Spring Boot.",
+          "Early-stage **restaurant rating** application with an unique take on the discovery experience, build on the **Java** stack with Spring Boot",
           "A developer-focused **static site generator** (or, a .NET project template) to bootstrap a site on GitHub Pages with minimum effort, backed by **JSON content**"
         ]
       }
@@ -344,7 +344,7 @@
     "dates": "2009–2014"
   },
   "footerContact": {
-    "phone": "+421949853547",
+    "phone": "+421 949 853 547",
     "email": "oliver.g.sk@gmail.com"
   }
 }
