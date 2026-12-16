@@ -300,11 +300,12 @@
             "text": "An experimental suite of .NET apps with an **unique approach to getting familiar with a foreign language**. Uses **OpenAI APIs**, and consists mostly of...",
             "children": [
               "A **Telegram Bot** that **tranlates** text, **transcribes** voice messages, and **speaks** to you in the language of your choosing",
-              "A web UI which provides **subtitles for social media content** (Reels, TikToks, YouTube) in the chosen language",
+              "A web UI which provides **subtitles for social media content** (Reels, etc.)",
               "An **ASP.NET** app serving both above use cases",
               "A **desktop GUI** for further fine-tuning the translated content"
             ]
           },
+          "A visual .NET **UI debug tool** for **hybrid WPF and WinForms** applications",
           "A personal **spending tracking app with an LLM twist**. Cross-platform, made in .NET using **Avalonia**, with **backend-as-a-service** through **Supabase**.",
           "**Android app turning** user's favorite **camera roll footage into live wallpapers**, chosen on random on every screen unlock",
           "Early-stage **restaurant rating** application with an unique take on the discovery experience, build on the **Java** stack with Spring Boot.",
