@@ -50,7 +50,7 @@
         "**Avalonia**, MAUI, Xamarin",
         "**PostgreSQL**, MS SQL Server",
         "**Android SDK**, Flutter, Jetpack",
-        "**Java**, Spring Boot, JOOQ,"
+        "**Java**, Spring Boot, jOOQ"
       ]
     },
     {
@@ -68,17 +68,17 @@
       ]
     },
     {
-      "title": "Tools",
+      "title": "Tools & Apps",
       "items": [
-        "**Git**, **Docker**",
-        "**Codex**, **Claude Code**",
+        "**Git**, **Docker** Compose",
+        "Codex, **AGENTS.md**",
         "**Github Actions**",
-        "**Supabase**",
-        "Automation, no-code, **n8n**",
-        "Firebase",
-        "Sentry",
+        "**Supabase**, Firebase",
+        "Sentry, OpenSearch",
+        "Linear, Jira, Confluence",
         "Azure DevOps, Jenkins",
-        "Jira, Confluence"
+        "Automation, no-code, **n8n**",
+        "JetBrains IDEs, Zed, Dia"
       ]
     }
   ],
