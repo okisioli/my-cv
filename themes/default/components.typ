@@ -3,13 +3,10 @@
 
 #let markdown(source) = cmarker.render(source, raw-typst: false)
 
-// Shared marker appearance for skills and achievements. Scaling is visual only,
-// so the heavier, larger characters do not increase line spacing.
+// Scale the markers without changing line spacing.
 #let accent-list-marker(symbol) = scale(110%, reflow: false, text(
-  weight: "black",
+  weight: "regular",
   fill: theme.accent-color,
-  // Keep the marker heavy even when Arial falls back to its bold face.
-  stroke: 0.12pt + theme.accent-color,
   symbol,
 ))
 
