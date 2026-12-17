@@ -28,9 +28,9 @@
         "display": "linkedin.com/in/oliver-gašpar-b8281852"
       },
       {
-        "label": "Github",
-        "url": "https://github.com/oli-g-sk",
-        "display": "github.com/oli-g-sk"
+        "label": "GitHub",
+        "url": "https://github.com/okisioli",
+        "display": "github.com/okisioli"
       }
     ]
   },
@@ -40,7 +40,7 @@
   },
   "skills": [
     {
-      "title": "Languages & Tech stack",
+      "title": "Languages & tech stack",
       "items": [
         "**C\\# / .NET Core**, Framework",
         "**ASP.NET Core**, Blazor",
@@ -50,11 +50,11 @@
         "**Avalonia**, MAUI, Xamarin",
         "**PostgreSQL**, MS SQL Server",
         "**Android SDK**, Flutter, Jetpack",
-        "**Java**, Spring Boot, JOOQ,"
+        "**Java**, Spring Boot, jOOQ"
       ]
     },
     {
-      "title": "Architecture & Practices",
+      "title": "Architecture & practices",
       "items": [
         "**MVVM** Model-View-ViewModel",
         "**Dependency Injection (DI)**",
@@ -68,17 +68,17 @@
       ]
     },
     {
-      "title": "Tools",
+      "title": "Tools & apps",
       "items": [
-        "**Git**, **Docker**",
-        "**Codex**, **Claude Code**",
-        "**Github Actions**",
-        "**Supabase**",
-        "Automation, no-code, **n8n**",
-        "Firebase",
-        "Sentry",
+        "**Git**, **Docker** Compose",
+        "Codex, **AGENTS.md**",
+        "**GitHub Actions**",
+        "**Supabase**, Firebase",
+        "Sentry, OpenSearch",
+        "Linear, Jira, Confluence",
         "Azure DevOps, Jenkins",
-        "Jira, Confluence"
+        "Automation, no-code, **n8n**",
+        "JetBrains IDEs, Zed, Dia"
       ]
     }
   ],
@@ -110,7 +110,7 @@
         "projects": [
           {
             "title": "PRIME",
-            "summary": "Worked on the company's **flagship broadcast graphics platform** with a real-time playout system where **reliability and responsiveness** were **_critical_**.",
+            "summary": "Worked on the company's **flagship broadcast graphics platform** with an **advanced 3D scene designer** and a **real-time playout system** where **reliability and responsiveness** were **_critical_**.",
             "details": {
               "role": ".NET Developer",
               "dates": "Sep 2022 – Oct 2025",
@@ -155,7 +155,7 @@
               ]
             },
             "items": [
-              "Had a voice in shaping a brand-new product on top of an established",
+              "Had a voice in shaping a brand-new product on top of the company's long-term flagship product.",
               "**Was responsible for** major parts of the **new UI and features**.",
               "Contributed to **engine-level features** and business logic."
             ]
@@ -215,7 +215,7 @@
               ]
             },
             "items": [
-              "Deliveder a small, interactive Android app aimed at children by myself",
+              "Delivered a small, interactive Android app aimed at children by myself.",
               "**Integrated video advertising** into the mobile application of a **major Czech radio** station.",
               "Worked on a new application combining concepts from recruitment platforms and social-media-style stories in a small team of three."
             ]
@@ -237,8 +237,8 @@
             "items": [
               "**Owned Android implementation** and most platform-specific integrations.",
               "Collaborated on UI design, adapting shared designs to Android while **advocating for native Android user experience**.",
-              "**Integrated observability platforms** like Firebase Crashlytics and Sentry",
-              "**Migrated our version control** system of choice from TFS **to Git**",
+              "**Integrated observability platforms** like Firebase Crashlytics and Sentry.",
+              "**Migrated our version control** system of choice from TFS **to Git**.",
               "Helped shape a unique concept combining an alarm clock with social networking features.",
               "The released app **won both main awards at Czech AppParade 25**."
             ]
@@ -249,7 +249,7 @@
         "title": "Masaryk University",
         "projects": [
           {
-            "summary": "Short term assignment during my studies of computer science at the university, and first experience with maintaining real-world, production-grade systems and a relatively high-traffic website.",
+            "summary": "Short-term assignment during my studies of computer science at the university, and first experience with maintaining real-world, production-grade systems and a relatively high-traffic website.",
             "details": {
               "role": "Web Developer",
               "dates": "Mar 2013 – Sep 2013",
@@ -268,7 +268,7 @@
   },
   "freelance": {
     "itemsHeading": "Some of the projects",
-    "title": "Freelance Work",
+    "title": "Freelance work",
     "projects": [
       {
         "summary": "Developed and maintained **web applications** and websites, often with a **custom lightweight CMS**, and handled **most of the UI design** work.",
@@ -280,35 +280,36 @@
           ]
         },
         "items": [
-          "A **Slovak equivalent of Groupon** (a local deals aggregator), for which I handled the entire front end and visual design",
-          "Modernization and maintenance of an **OpenCart-based e-commerce website** for a nationwide retailer of bicycle parts and accessories",
-          "Redesign of several websites for a Prague-based business offering city tours, experiences, and stag parties",
-          "A complete website for a small, family-run tennis coaching business",
-          "Website for a local non-profit helping women with cancer"
+          "A **Slovak equivalent of Groupon** (a local deals aggregator), for which I handled the entire front end and visual design.",
+          "Modernization and maintenance of an **OpenCart-based e-commerce website** for a nationwide retailer of bicycle parts and accessories.",
+          "Redesign of several websites for a Prague-based business offering city tours, experiences, and stag parties.",
+          "A complete website for a small, family-run tennis coaching business.",
+          "Website for a local non-profit helping women with cancer."
         ]
       }
     ]
   },
   "personalProjects": {
     "itemsHeading": "Some of the projects",
-    "title": "Personal Projects & Open-Source",
+    "title": "Personal projects & open source",
     "projects": [
       {
         "summary": "I really love building software in my spare time as well, either to come up with the \"next big thing\", or because I thought of an interesting technical challenge or experiment to try.",
         "items": [
           {
-            "text": "An experimental suite of .NET apps with an **unique approach to getting familiar with a foreign language**. Uses **OpenAI APIs**, and consists mostly of...",
+            "text": "An experimental suite of .NET apps with an **unique approach to getting familiar with a foreign language**. Uses **OpenAI APIs**, and consists mostly of:",
             "children": [
-              "A **Telegram Bot** that **tranlates** text, **transcribes** voice messages, and **speaks** to you in the language of your choosing",
-              "A web UI which provides **subtitles for social media content** (Reels, TikToks, YouTube) in the chosen language",
-              "An **ASP.NET** app serving both above use cases",
-              "A **desktop GUI** for further fine-tuning the translated content"
+              "A **Telegram Bot** that **tranlates** text, **transcribes** voice messages, and **speaks** to you in the language of your choosing.",
+              "A web UI which provides **subtitles for social media content** (Reels, etc.).",
+              "An **ASP.NET** app serving both above use cases.",
+              "A **desktop GUI** for further fine-tuning the translated content."
             ]
           },
-          "A personal **spending tracking app with an LLM twist**. Cross-platform, made in .NET using **Avalonia**, with **backend-as-a-service** through **Supabase**.",
-          "**Android app turning** user's favorite **camera roll footage into live wallpapers**, chosen on random on every screen unlock",
+          "A visual .NET **UI debug tool** for **hybrid WPF and WinForms** applications.",
+          "A personal **spending tracking app with an LLM twist**: cross-platform, made in .NET using **Avalonia**, with **backend-as-a-service** through **Supabase**.",
+          "**Android app turning** user's favorite **camera roll footage into live wallpapers**, chosen on random on every screen unlock.",
           "Early-stage **restaurant rating** application with an unique take on the discovery experience, build on the **Java** stack with Spring Boot.",
-          "A developer-focused **static site generator** (or, a .NET project template) to bootstrap a site on GitHub Pages with minimum effort, backed by **JSON content**"
+          "A developer-focused **static site generator** (or, a .NET project template) to bootstrap a site on GitHub Pages with minimum effort, backed by **JSON content**."
         ]
       }
     ]
@@ -343,7 +344,7 @@
     "dates": "2009–2014"
   },
   "footerContact": {
-    "phone": "+421949853547",
+    "phone": "+421 949 853 547",
     "email": "oliver.g.sk@gmail.com"
   }
 }
