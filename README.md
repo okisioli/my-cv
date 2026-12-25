@@ -25,14 +25,14 @@ Please look at the [installation instructions](https://typst.app/open-source/#do
 
 After you checkout the repository, run the following command in its root:
 
-```bash
-typst compile cv.typ cv-light.pdf
+```powershell
+typst compile cv.typ cv.pdf
 ```
 
-If the default CV is too bright, you can compile it with the lights off.
+If the default CV is too bright, you can compile it with the lights off:
 
-```bash
-typst compile --input mode=dark cv.typ cv-dark.pdf
+```powershell
+typst compile --input mode=dark cv.typ cv.pdf
 ```
 
 ## 📦 Download the PDF
